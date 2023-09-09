@@ -1,5 +1,5 @@
-Welcome to the mildew-detection-in-cherry-leaves  Review of Farmy & FoodsCompany
-. Why does your company need a software solution?
+
+1. Why does your company need a software solution?
 
 Recently at Farmy & Foods we are facing a challenge with our sour cherry plantations which have been presenting powdery mildew a fungal disease. Machine Leraning is a good way to build an image classifier as we need to distinguish between healthy and parasitized cherry leaves. The cherry plantation crop is one of our finest products in our portfolio and we are concerned about supplying the market with a product of compromised quality.
 Hence we thought that a Machine Learning system that is capable of detecting and classifying instantly, using a tree leaf image, whether or not a certain tree needs and antifungal treatment.
