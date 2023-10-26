@@ -22,7 +22,7 @@
 Also, the capability to predict if a cherry leaf is healthy or contains powdery mildew with sufficient accuracy (>86%) and a model potentially applicable to other crops.
 
 5.  Can you break down the project into Epics and User Stories?
-The following tasks are part of the CRISP-DM process used to develop this project. (See the [Project page](https://github.com/users/cla-cif/projects/2/views/1))
+The following tasks are part of the CRISP-DM process used to develop this project. (See the [Project page](https://mildew-leaves-detector-1a60bad7c5a0.herokuapp.com/))
 
 *  Information gathering and data collection.
 *  Data visualization, cleaning, and preparation.
