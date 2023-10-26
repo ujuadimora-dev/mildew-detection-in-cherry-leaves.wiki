@@ -34,7 +34,7 @@ The following tasks are part of the CRISP-DM process used to develop this projec
 The client provided the data under an NDA (non-disclosure agreement), therefore the data should only be shared with professionals that are officially involved in the project.
 
 7. Does the data suggest a particular model?
-The data suggests an image classifier, indicating whether a particular cherry leaf is healthy or contains powdery mildew. Two approaches (binary/multiclass classification) were evaluated in the [README.md](https://github.com/cla-cif/Cherry-Powdery-Mildew-Detector)
+The data suggests an image classifier, indicating whether a particular cherry leaf is healthy or contains powdery mildew. Two approaches (binary/multiclass classification) were evaluated in the [README.md][(https://github.com/cla-cif/Cherry-Powdery-Mildew-Detector](https://github.com/ujuadimora-dev/mildew-detection-in-cherry-leaves#readme))
 
 8. What are the model's inputs and intended outputs?
 *  The input is a cherry leaf image from the Kaggle dataset and the output (shown and downloadable from the dashboard) is a prediction of whether the cherry leaf is healthy or contains powdery mildew.
@@ -53,8 +53,8 @@ the differences between average healthy and average powdery mildew cherry leaves
 an image montage for each class.
 
 Business Requirement 2
-*  Develop an ML system that is capable of predicting whether a cherry leaf is healthy or contains powdery mildew using a Neural Networks to map the relationships between the features and the labels.
-Take into consideration GitHub and Heroku file size restrictions before push to GitHub and Deploy on Heroku. GitHub needs Git LFS (Large File Storage) to push files larger than 100Mb, Heroku maximum slug size is 500Mb.
+*  Develop an ML system that is capable of predicting whether a cherry leaf is healthy or contains powdery mildew using a Neural Network to map the relationships between the features and the labels.
+Take into consideration GitHub and Heroku file size restrictions before pushing to GitHub and Deploy on Heroku. GitHub needs Git LFS (Large File Storage) to push files larger than 100Mb, Heroku's maximum slug size is 500Mb.
 
 12. Dashboard Expectations
 The dashboard contains:
