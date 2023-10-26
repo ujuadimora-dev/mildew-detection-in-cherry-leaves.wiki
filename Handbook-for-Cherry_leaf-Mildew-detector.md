@@ -10,22 +10,23 @@
 
 3. Does the client need a dashboard or an API endpoint?
 
-2. The client needs a dashboard. Streamlit was chosen to develop this dashboard containing the above pages as per client request:
+
+2. The client needs a dashboard. Streamlit was chosen to develop this dashboard containing the above pages as per client's request:
 *  Summary page (homepage, presentation of the dashboard)
 *  Leaves visualizer (see Business Requirement #1)
-*  Model performance (plot model performance with explaination)
+*  Model performance (plot model performance with explanation)
 *  Mildew detector (upload widget and download button)
 
-4. What does the client consider as a successful project outcome?
+4. What does the client consider a successful project outcome?
 *  A study showing how to visually differentiate a cherry leaf that is healthy from one that contains powdery mildew (Business Requirement #1).
-Also, the capability to predict if a cherry leaf is healthy or contains powdery mildew with a sufficient accuracy (>86%) and a model potentially applicable to other crops.
+Also, the capability to predict if a cherry leaf is healthy or contains powdery mildew with sufficient accuracy (>86%) and a model potentially applicable to other crops.
 
 5.  Can you break down the project into Epics and User Stories?
-The following tasks are part of the CRISP DM process used to develop this project. (See the [Project page](https://github.com/users/cla-cif/projects/2/views/1))
+The following tasks are part of the CRISP-DM process used to develop this project. (See the [Project page](https://github.com/users/cla-cif/projects/2/views/1))
 
 *  Information gathering and data collection.
 *  Data visualization, cleaning, and preparation.
-*  Model training, optimization and validation.
+*  Model training, optimization, and validation.
 *  Dashboard planning, designing, and development.
 *  Dashboard deployment and release.
 
@@ -36,10 +37,10 @@ The client provided the data under an NDA (non-disclosure agreement), therefore 
 The data suggests an image classifier, indicating whether a particular cherry leaf is healthy or contains powdery mildew. Two approaches (binary/multiclass classification) were evaluated in the [README.md](https://github.com/cla-cif/Cherry-Powdery-Mildew-Detector)
 
 8. What are the model's inputs and intended outputs?
-*  The input is a cherry leaf image from the Kaggle dataset and the output (showed and downloadable from the dashboard) is a prediction of whether the cherry leaf is healthy or contains powdery mildew.
+*  The input is a cherry leaf image from the Kaggle dataset and the output (shown and downloadable from the dashboard) is a prediction of whether the cherry leaf is healthy or contains powdery mildew.
 
 9. What are the criteria for the performance goal of the predictions?
-*  We agreed with the client a degree of 86% accuracy.
+*  We agreed with the client on a degree of 86% accuracy.
 
 10. How will the client benefit?
 The client will not supply the market with a product of compromised quality.
