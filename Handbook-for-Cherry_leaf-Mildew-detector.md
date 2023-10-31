@@ -36,6 +36,7 @@ The client provided the data under an NDA (non-disclosure agreement), therefore 
 7. Does the data suggest a particular model?
 The data suggests an image classifier, indicating whether a particular cherry leaf is healthy or contains powdery mildew. Two approaches (binary/multiclass classification) were evaluated in the (See the [Readme page](https://github.com/ujuadimora-dev/mildew-detection-in-cherry-leaves#readme/))
 
+
 8. What are the model's inputs and intended outputs?
 *  The input is a cherry leaf image from the Kaggle dataset and the output (shown and downloadable from the dashboard) is a prediction of whether the cherry leaf is healthy or contains powdery mildew.
 
